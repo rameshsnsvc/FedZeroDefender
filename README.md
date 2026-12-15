@@ -281,7 +281,6 @@ FedZeroDefender/
 |   |-- tested-versions.txt
 |
 |-- examples/
-|   |-- README.md
 |   |-- model.pt
 |   |-- metrics.csv
 |   |-- rounds.csv
@@ -636,23 +635,6 @@ Custom parameters can be supplied using the `--set` option.
 python main.py --out results/custom --set rounds=5 clients=3 batch=256
 ```
 
-## Google Colab Support
-
-A Jupyter notebook is available at:
-
-```text
-notebooks/FedZeroDefender_Colab.ipynb
-```
-
-To use the notebook:
-
-1. Open Google Colab.
-2. Upload the FedZeroDefender notebook.
-3. Upload the project ZIP file.
-4. Install the required dependencies.
-5. Execute the notebook cells sequentially.
-6. Review the performance metrics and visualizations.
-
 ## Reproducibility
 
 FedZeroDefender supports configurable random seeds, recorded experiment settings, dataset partition tracking, and repeatable model evaluation.
@@ -690,6 +672,3 @@ Privacy-enabled operations use fresh randomness. GPU execution may not provide b
 
 The framework enables systematic evaluation of known and previously unseen network attacks while supporting configurable collaborative learning, security analysis, and model interpretability.
 
----
-
-**FedZeroDefender — Trust-Aware Federated Intelligence for Zero-Day Intrusion Detection.**
