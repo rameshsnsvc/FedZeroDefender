@@ -1,5 +1,5 @@
 [![DOI](https://zenodo.org/badge/github/1497579432.svg)](https://doi.org/10.5281/zenodo.25232806)
-[GitHub – FedZeroDefender](https://github.com/rameshsnsvc/FedZeroDefender/blob/main/README.md)
+
 # FedZeroDefender
 
 ## Trust-Aware Federated Learning Framework for Zero-Day Intrusion Detection
