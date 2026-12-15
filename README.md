@@ -218,8 +218,6 @@ Dataset profiles are available in `configs/datasets.yaml`.
 
 External datasets must be downloaded separately and configured according to the required feature and label formats.
 
-For detailed dataset preparation, refer to [Dataset Documentation](docs/DATASETS.md).
-
 ## Zero-Day Attack Families
 
 The CIC-IDS2017 configuration evaluates the following held-out attack families:
@@ -510,50 +508,6 @@ The framework supports the following evaluation measures:
 - Communication overhead
 - Local inference latency
 
-## Results and Visualizations
-
-### Confusion Matrix
-
-![Confusion Matrix](examples/confusion.png)
-
-The confusion matrix illustrates the classification performance for normal and malicious network traffic.
-
-### Attack-Family Detection
-
-![Attack Family Detection](examples/families.png)
-
-The attack-family visualization presents detection performance across individual attack categories.
-
-### Client Trust Analysis
-
-![Client Trust Analysis](examples/trust.png)
-
-The trust visualization presents client trust behaviour during federated communication rounds.
-
-### Grad-CAM Visualization
-
-![Grad-CAM Visualization](examples/gradcam.png)
-
-Grad-CAM highlights temporal regions that contribute to the detector's classification decisions.
-
-### Feature Importance Analysis
-
-![SHAP Analysis](examples/shap.png)
-
-The Shapley-value visualization identifies influential input features contributing to intrusion detection decisions.
-
-The included visualizations represent the packaged demonstration configuration.
-
-## Output Files
-
-The demonstration outputs are stored under:
-
-```text
-results/demo_*/full/seed_0/
-```
-
-The framework provides the following output artifacts:
-
 | Output File | Description |
 |-------------|-------------|
 | metrics.csv | Model performance metrics |
@@ -660,14 +614,6 @@ Privacy-enabled operations use fresh randomness. GPU execution may not provide b
 - Privacy-preserving intrusion detection
 - Intelligent threat analysis
 - Explainable cybersecurity systems
-## Documentation
-
-- [Dataset Preparation](docs/DATASETS.md)
-- [Implementation Methods](docs/METHODS.md)
-- [Privacy and Security](docs/PRIVACY.md)
-- [Environment Versions](docs/tested-versions.txt)
-- [Example Outputs](examples/README.md)
-
 ## Conclusion
 
 The framework enables systematic evaluation of known and previously unseen network attacks while supporting configurable collaborative learning, security analysis, and model interpretability.
