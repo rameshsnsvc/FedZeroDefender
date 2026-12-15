@@ -4,7 +4,7 @@
 
 ## Trust-Aware Federated Learning Framework for Zero-Day Intrusion Detection
 
-FedZeroDefender is an advanced cybersecurity framework designed to detect known and previously unseen network attacks using federated learning, semi-supervised deep learning, trust-aware aggregation, privacy-preserving mechanisms, and Explainable Artificial Intelligence (XAI).
+FedZeroDefender is an advanced cybersecurity framework designed to detect known and previously unseen network attacks using federated learning, semi-supervised deep learning, trust-aware aggregation, privacy-preserving mechanisms,  Artificial Intelligence (XAI).
 
 The framework integrates the FedZeroNet intrusion detection model with collaborative learning across multiple clients, enabling intelligent network threat detection and robust model aggregation.
 
@@ -144,7 +144,7 @@ The federated learning module enables multiple clients to collaboratively train 
 - Global model distribution
 - Local parameter updates
 - Trust-weighted model aggregation
-- Iterative global model optimization
+- Iterative global model 
 
 ### 3. Semi-Supervised Learning
 
@@ -230,7 +230,7 @@ The CIC-IDS2017 configuration evaluates the following held-out attack families:
 | Web XSS | Cross-site scripting |
 | Infiltration | Network infiltration |
 | SQL Injection | Database-oriented attack |
-| Heartbleed | Security vulnerability exploitation |
+| Heartbleed | Security exploitation |
 
 These attack families are excluded from model training and evaluated during testing.
 
@@ -272,7 +272,6 @@ FedZeroDefender/
 |   |-- research.yaml
 |   |-- privacy.yaml
 |   |-- robustness.yaml
-|   |-- scalability.yaml
 |   |-- datasets.yaml
 |
 |-- docs/
@@ -448,13 +447,6 @@ python main.py --config configs/research.yaml --experiment baselines --out resul
 ```bash
 python main.py --config configs/robustness.yaml --experiment robustness --out results/p4 --runs 10
 ```
-
-### Scalability Analysis
-
-```bash
-python main.py --config configs/scalability.yaml --experiment scalability --out results/scale
-```
-
 ### Temporal Analysis
 
 ```bash
@@ -518,15 +510,6 @@ The framework supports the following evaluation measures:
 - Client trust scores
 - Communication overhead
 - Local inference latency
-
-### Statistical Analysis
-
-- Mean performance
-- Sample standard deviation
-- Student's t confidence intervals
-- Wilcoxon signed-rank test
-- Rank-biserial effect size
-- Holm correction
 
 ## Results and Visualizations
 
