@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1497579432.svg)](https://doi.org/10.5281/zenodo.25232806)
+
 # FedZeroDefender
 
 ## Trust-Aware Federated Learning Framework for Zero-Day Intrusion Detection
