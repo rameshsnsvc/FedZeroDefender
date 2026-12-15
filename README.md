@@ -241,7 +241,6 @@ These attack families are excluded from model training and evaluated during test
 | NumPy | Numerical computation |
 | Pandas | Data preprocessing |
 | Scikit-learn | Machine learning and evaluation |
-| SciPy | Statistical analysis |
 | Matplotlib | Performance visualization |
 | PyYAML | Configuration management |
 | Cryptography | Security operations |
@@ -517,7 +516,6 @@ The framework supports the following evaluation measures:
 - Client trust scores
 - Communication overhead
 - Local inference latency
-- Statistical significance analysis
 
 ### Statistical Analysis
 
@@ -645,7 +643,6 @@ The security module supports validation of encrypted parameter transport and sig
 | research.yaml | Extended model training |
 | privacy.yaml | Privacy-preserving training |
 | robustness.yaml | Robustness evaluation |
-| scalability.yaml | Client scalability evaluation |
 | datasets.yaml | Dataset configuration |
 
 Custom parameters can be supplied using the `--set` option.
@@ -681,7 +678,6 @@ FedZeroDefender supports configurable random seeds, recorded experiment settings
 - Feature selection tracking
 - Model checkpoint storage
 - Prediction storage
-- Statistical performance comparison
 
 Privacy-enabled operations use fresh randomness. GPU execution may not provide bitwise-identical results.
 
@@ -697,15 +693,6 @@ Privacy-enabled operations use fresh randomness. GPU execution may not provide b
 - Privacy-preserving intrusion detection
 - Intelligent threat analysis
 - Explainable cybersecurity systems
-
-## Implementation Scope
-
-FedZeroDefender operates on numerical network flow records using an offline, sequential federated client simulation.
-
-The framework does not capture live network traffic or require physical client devices.
-
-The included CPU demonstration and security checks provide software verification evidence. External benchmark validation, GPU execution, distributed network deployment, and physical edge-device measurements remain to be verified.
-
 ## Documentation
 
 - [Dataset Preparation](docs/DATASETS.md)
@@ -714,13 +701,7 @@ The included CPU demonstration and security checks provide software verification
 - [Environment Versions](docs/tested-versions.txt)
 - [Example Outputs](examples/README.md)
 
-## Citation
-
-Citation information is available in the [CITATION.cff](CITATION.cff) file.
-
 ## Conclusion
-
-FedZeroDefender provides an integrated framework for intelligent intrusion detection by combining federated learning, semi-supervised deep learning, adaptive trust management, privacy-preserving mechanisms, and explainable artificial intelligence.
 
 The framework enables systematic evaluation of known and previously unseen network attacks while supporting configurable collaborative learning, security analysis, and model interpretability.
 
