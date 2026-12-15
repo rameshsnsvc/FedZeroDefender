@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: "FedZeroDefender"
+message: "Please cite the corresponding FedZeroDefender manuscript when using this research implementation."
+authors:
+  - name: "FedZeroDefender research team"
+version: "0.1.0"

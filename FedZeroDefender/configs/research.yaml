@@ -1,0 +1,11 @@
+data: data/CIC-IDS2017
+clients: 5
+rounds: 50
+batch: 256
+alpha: 0.5
+fraction: 0.1
+pretrain: 500
+explain: true
+permutations: 64
+dpi: 600
+plots: true

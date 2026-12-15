@@ -1,0 +1,10 @@
+data: data/CIC-IDS2017
+clients: 5
+rounds: 50
+batch: 256
+alpha: 0.5
+dp: true
+he: true
+noise: 0.58
+stats_noise: 200
+plots: true

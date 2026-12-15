@@ -1,0 +1,17 @@
+.............                                                            [100%]
+13 passed in 6.81s
+GENERATED DEMO DATA
+full seed 0 round 1/12 accepted 3/3
+full seed 0 round 2/12 accepted 3/3
+full seed 0 round 3/12 accepted 3/3
+full seed 0 round 4/12 accepted 3/3
+full seed 0 round 5/12 accepted 3/3
+full seed 0 round 6/12 accepted 3/3
+full seed 0 round 7/12 accepted 3/3
+full seed 0 round 8/12 accepted 3/3
+full seed 0 round 9/12 accepted 3/3
+full seed 0 round 10/12 accepted 3/3
+full seed 0 round 11/12 accepted 3/3
+full seed 0 round 12/12 accepted 3/3
+{"accuracy": 0.8393939393939394, "precision": 1.0, "recall": 0.6466666666666666, "specificity": 1.0, "fpr": 0.0, "fnr": 0.35333333333333333, "macro_f1": 0.8285479016968758, "weighted_f1": 0.8324681562861759, "auc": 0.9708148148148149, "ap": 0.9754858838397489, "tn": 180, "fp": 0, "fn": 53, "tp": 97, "macro_zadr": 0.65, "micro_zadr": 0.65, "zero_macro_auc": 0.9637222222222223, "zero_macro_f1": 0.8827830272580265, "bytes_per_round": 5341500.0}
+Batch-one latency ms (p50, p95) [0.507765  2.0719344]

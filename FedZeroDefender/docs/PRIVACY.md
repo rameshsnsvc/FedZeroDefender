@@ -1,0 +1,21 @@
+# Privacy and transport boundaries
+
+This is a single-process research simulation. The host has access to every client. Do not deploy it as a security boundary or release its files as differentially private data.
+
+## Block training
+
+Set dp true, pretrain 0 and choose a noise multiplier. GroupNorm replaces BatchNorm for this path. Each source and client has disjoint chronological blocks of up to ten flows. The expected batch is at most batch/10 blocks. The code calculates q using the actual number of blocks. Each step draws independent Bernoulli inclusion indicators, sums jointly clipped detector and critic gradients at norm 1 and adds Gaussian noise before the Adam update. Empty samples also yield a noisy step. SMOTE stays inside a block. Generator updates use the noisy critic and independent family draws. Private-mode confidence statistics use a vector of first and second moments over fixed padded slots, with labelled slots set to zero. The vector release uses a conservative add/remove sensitivity of ten times the square root of two before normalisation. This differs from an unpadded sample mean and standard deviation.
+
+The built-in integer-order RDP calculation uses log-space Poisson sampled Gaussian moments at orders 2 through 128, plus Gaussian events for moments and optional histograms. Conversion uses delta 1e-5. It assumes fixed partitions, fixed block slots and add/remove adjacency with a fixed denominator. conditional_epsilon in rounds.csv is a per-client training bound under these assumptions. It charges every round up to the reported round, including skipped rounds. It is not an end-to-end guarantee. Do not quote epsilon 5 based on the YAML noise multiplier. The more conservative integer-order conversion can disagree with the paper.
+
+## Preprocessing options
+
+By default scaling and ranking are fitted on training records without noise. This isolates the block training experiment. For a fixed externally public transform, specify public_scaler pointing to a JSON containing columns, low and high arrays of length 40. A privately fitted scaler cannot be treated as public. Alternatively specify hist_bounds pointing to a JSON mapping at least 40 public feature names to public pairs of lower and upper bounds. Use normalised column names. A 64-bin joint count vector covers unlabeled, benign and malicious groups. Counts are perturbed once with noise multiplier hist_noise (default 50) and sensitivity ten times the square root of the feature count. The same noisy summary drives clipping and binary supervised ranking. Large noise may dominate small datasets.
+
+Partition selection, deduplication, changes to block boundaries, client sizes, class vocabularies, audit data, reference data and exported diagnostic artifacts are outside this accounting. Raw predictions, manifests and diagnostic logs are local artifacts. Formal release would require a reviewed adjacency model, secure randomness, reviewed bookkeeping and separate protection of those outputs. Do not use real confidential inputs without appropriate controls.
+
+## Transport
+
+With he true the simulator uses python-paillier with a fresh 2048-bit keypair. Packing uses 51 offset values per plaintext, 40-bit slots and scale 65536. Out-of-range values raise an error. P-256 keys sign a digest of identity, round, nonce and ciphertexts. The server and audit role verify independently. Each identity submits once per round. Only the audit object holds the private key and decrypts individual sanitized model parameters for scoring. The server evaluates integer-weighted ciphertext sums. The audit role removes offsets and normalises with the actual quantised weight sum. Communication logs count simulated parameter uploads, envelope bytes and two statistics, excluding downloads, TLS and framing.
+
+Only model vectors go through Paillier. Confidence summaries, validation decisions and aggregate results are in-process values. This simulation omits network TLS, X.509 provisioning, process isolation, persistent key storage and independent servers. The roles and the coordinator share a Python runtime. check_security.py runs a small genuine encryption test. Full models require thousands of 2048-bit operations per client. Allow minutes per round on CPU and benchmark locally before committing to a sweep.

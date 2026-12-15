@@ -1,0 +1,8 @@
+data: data/CIC-IDS2017
+clients: 20
+faults: 2
+batch: 256
+rounds: 50
+alpha: 0.5
+pretrain: 500
+plots: true

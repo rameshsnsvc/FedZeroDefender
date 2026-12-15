@@ -1,0 +1,8 @@
+data: data/CIC-IDS2017
+clients: 100
+batch: 256
+rounds: 80
+participation: 0.8
+stale: true
+alpha: 0.5
+plots: true

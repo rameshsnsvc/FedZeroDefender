@@ -1,0 +1,10 @@
+clients: 3
+rounds: 12
+batch: 64
+alpha: 1.5
+fraction: 0.1
+pretrain: 10
+explain: true
+permutations: 4
+dpi: 120
+plots: true

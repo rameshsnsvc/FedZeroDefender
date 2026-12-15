@@ -1,0 +1,21 @@
+# Schema presets. Edit these entries to match the actual CSV release.
+CIC-IDS2017:
+  label_column: Label
+  hold: [webbruteforce, webxss, infiltration, sqlinjection, heartbleed]
+CSE-CIC-IDS2018:
+  label_column: Label
+  single_flow: true
+  hold: [webbruteforce, webxss, infiltration, sqlinjection]
+UNSW-NB15:
+  label_column: attack_cat
+  single_flow: true
+  categorical: [proto, service, state]
+  hold: [worms, shellcode]
+TON_IoT:
+  label_column: type
+  rename: {ts: timestamp}
+  categorical: [proto, service, conn_state]
+  hold: [xss, injection]
+Edge-IIoTset:
+  label_column: Attack_type
+  hold: [xss, sqlinjection]
